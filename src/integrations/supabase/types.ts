@@ -24,6 +24,7 @@ export type Database = {
           missing_skills: string[]
           resume_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -71,6 +72,7 @@ export type Database = {
           required_skills: string[]
           title: string
         }
+        ComputedFields: never
         Insert: {
           apply_url?: string | null
           company?: string | null
@@ -109,6 +111,7 @@ export type Database = {
           preferred_job_id: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           candidate_name: string
           created_at?: string
